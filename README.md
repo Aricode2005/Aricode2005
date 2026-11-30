@@ -17,7 +17,7 @@
 
 ## 🚀 About me
 
-- 🎓 B.E. in Computer Science & Engineering at **Jadavpur University**, 9.56 GPA
+- 🎓 B.E. in Computer Science & Engineering at **Jadavpur University**, 9.51 GPA
 - 🤖 Building **agentic AI systems**: MCP servers, tool-using LLM agents, RAG assistants
 - ⚙️ Interested in **distributed backends**: Kafka, Redis, ACID transactions, race-condition-free ledgers
 - 📈 Interested in **finance and markets**: payments, fraud detection, algorithmic trading
